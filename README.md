@@ -26,14 +26,14 @@
 
 <br>
 
-Hey, I'm **Benji** — third-year Information Sciences (SI2) student at the **Faculty of Sciences and Techniques of Sbeitla** (University of Kairouan, Tunisia).
+Hey, I'm **Benji** — third-year Information Sciences (SI2) student at the **Faculty of Sciences and Techniques of Sbeitla** (University of Kairouan, Tunisia), currently **seeking a PFE internship**.
 
-I'm finishing my PFE at **Astrée Assurances (BIAT Group)**, building a hybrid insurance platform with **Flutter**, **Angular**, **Firebase**, and the **Gemini API**. I like full-stack work, wiring AI into real products, and disciplined engineering workflows (**Scrum**, **Jira**, **CI/CD**, **2TUP**). On the side I'm learning Japanese, with the long-term goal of working in Japan.
+I build full-stack web and mobile apps with **Flutter**, **Angular**, **Firebase**, and **Supabase**, wire the **Gemini API** and LLM workflows into real products, and follow disciplined engineering practices (**Scrum**, **Jira**, **CI/CD**, **2TUP**). On the side I'm learning Japanese, with the long-term goal of working in Japan.
 
 <p align="center">
-  <img src="assets/doom-mask.svg" alt="Pixel art Doctor Doom iron mask and emerald hood" height="128">
+  <img src="assets/doctor-doom.svg" alt="Pixel art Doctor Doom sprite" height="162">
   &nbsp;&nbsp;&nbsp;
-  <img src="assets/sanctum-terminal.svg" alt="Pixel art Castle Doom terminal and glowing brew" height="128">
+  <img src="assets/sanctum-terminal.svg" alt="Pixel art Castle Doom terminal and glowing brew" height="162">
 </p>
 
 <div align="center">
@@ -47,7 +47,6 @@ I'm finishing my PFE at **Astrée Assurances (BIAT Group)**, building a hybrid i
 | scope | project | built with |
 |---|---|---|
 | `[PUBLIC]` | [**doctor-appointment-app**](https://github.com/Benjidagoat-maker/doctor-appointment-app) — appointment booking app | `Flutter` · `Firebase Auth` · `Cloud Firestore` |
-| `[PFE]` | **Hybrid insurance platform** — Astrée Assurances (company project, code not public) | `Flutter` · `Angular` · `Firebase` · `Gemini API` |
 | `[FST-SBZ]` | **Federated project management platform** — 4 actor roles, Scrum backlog, Jira ↔ GitHub Actions sync, BDD tests | `Supabase` · `PostgreSQL` · `GitHub Actions` · `Playwright` · `TypeScript` |
 | `[APP]` | **Japanese learning app** — lessons mapped to CEFR & JLPT levels with a quiz engine | `React` · `Tailwind CSS` |
 
@@ -69,10 +68,11 @@ I'm finishing my PFE at **Astrée Assurances (BIAT Group)**, building a hybrid i
 
 <br>
 
+- **`seeking`** — **PFE internship** in full-stack development or AI integration
 - **`learning`** — Japanese (aiming for JLPT N5), system design for distributed apps, English B2+
 - **`building`** — AI-augmented full-stack apps, Supabase + Angular
 - **`exploring`** — LLM tool-calling and agents, serverless architectures
-- **`open to`** — full-stack and AI integration roles, remote or international work, opportunities in Japan, open source, grad programs in AI / software engineering
+- **`open to`** — PFE internship, full-stack and AI integration roles, remote or international work, opportunities in Japan, open source, grad programs in AI / software engineering
 
 <div align="center">
 
@@ -82,7 +82,11 @@ I'm finishing my PFE at **Astrée Assurances (BIAT Group)**, building a hybrid i
 
 <br><br>
 
-<img src="https://raw.githubusercontent.com/Benjidagoat-maker/Benjidagoat-maker/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Benjidagoat-maker/Benjidagoat-maker/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Benjidagoat-maker/Benjidagoat-maker/output/github-contribution-grid-snake.svg">
+  <img src="https://raw.githubusercontent.com/Benjidagoat-maker/Benjidagoat-maker/output/github-contribution-grid-snake-dark.svg" alt="Green contribution snake eating through GitHub activity" width="100%">
+</picture>
 
 <br><br>
 
